@@ -1,0 +1,6 @@
+{
+  "name": "Darian Home Services — CSRA Landscaping",
+  "description": "Darian Home Services by Darian Brown. Reliable tree pruning, planting, overgrown yard cleanups, and hedge & lawn care in the CSRA (Central Savannah River Area).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
