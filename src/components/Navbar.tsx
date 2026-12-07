@@ -48,15 +48,28 @@ export default function Navbar() {
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-8">
-        {/* Zone 1: Single-line Wordmark */}
+        {/* Zone 1: Wordmark with Live Demo Site tiny text */}
         <motion.a
           href="#top"
-          whileHover={{ scale: 1.02 }}
+          whileHover={{ scale: 1.01 }}
           whileTap={{ scale: 0.98 }}
           transition={{ duration: 0.15 }}
-          className="font-serif text-lg sm:text-xl font-semibold uppercase tracking-wide whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#74B816] rounded"
+          className="flex flex-col justify-center shrink-0 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#74B816] rounded"
         >
-          {BUSINESS_INFO.name}
+          <span className="font-serif text-lg sm:text-xl font-semibold uppercase tracking-wide whitespace-nowrap leading-none">
+            {BUSINESS_INFO.name}
+          </span>
+          <span
+            className={`text-[10px] sm:text-[11px] font-sans font-medium tracking-wider uppercase transition-colors duration-200 flex items-center gap-1.5 mt-1 ${
+              scrolled || mobileOpen ? 'text-[#29523D]' : 'text-[#A9E34B]'
+            }`}
+          >
+            <span
+              className="inline-block w-1.5 h-1.5 rounded-full bg-[#74B816] animate-pulse shrink-0"
+              aria-hidden="true"
+            />
+            Live Demo Site
+          </span>
         </motion.a>
 
         {/* Zone 2: Clean Single-line Nav Links */}
